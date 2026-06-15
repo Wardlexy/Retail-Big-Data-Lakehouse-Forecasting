@@ -1,0 +1,47 @@
+{
+  "run_timestamp_utc": "2026-06-15T03:57:39+00:00",
+  "checks": [
+    {
+      "name": "raw_train_rows_present",
+      "status": "pass",
+      "severity": "error",
+      "detail": "rows=9612"
+    },
+    {
+      "name": "silver_rows_present",
+      "status": "pass",
+      "severity": "error",
+      "detail": "rows=9592"
+    },
+    {
+      "name": "duplicate_sales_keys_removed",
+      "status": "pass",
+      "severity": "error",
+      "detail": "duplicate keys=0"
+    },
+    {
+      "name": "weekly_sales_positive",
+      "status": "pass",
+      "severity": "error",
+      "detail": "min weekly sales=1034.83"
+    },
+    {
+      "name": "no_missing_gold_sales",
+      "status": "pass",
+      "severity": "error",
+      "detail": "missing=0"
+    },
+    {
+      "name": "holiday_values_binary",
+      "status": "pass",
+      "severity": "error",
+      "detail": "values=[0, 1]"
+    },
+    {
+      "name": "date_range_has_multiple_months",
+      "status": "pass",
+      "severity": "warning",
+      "detail": "months=19"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "model": "numpy_linear_regression",
+  "train_rows": 7673,
+  "test_rows": 1919,
+  "rmse": 766.06,
+  "mae": 535.36,
+  "r2": 0.9699,
+  "top_feature": "Store_Dept_Historical_Avg_Sales"
+}

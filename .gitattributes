@@ -1,0 +1,8 @@
+# Keep GitHub language stats focused on the implementation.
+data/source/* linguist-generated
+data/bronze/* linguist-generated
+data/silver/* linguist-generated
+data/gold/* linguist-generated
+reports/* linguist-generated
+legacy/* linguist-documentation
+
